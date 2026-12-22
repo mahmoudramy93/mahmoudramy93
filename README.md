@@ -1,42 +1,43 @@
-<p align="center"><img alt="Hello, world!👋" src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=Fira+Code&pause=1000&lines=Hello,+world!+👋" /></p>
-<h1 align="center">I'm Mahmoud Elbehery</h1>
-<h3 align="center"> Backend Software Engineer | DevOps | Senior System Administrator | IT Infrastructure Engineer @ Harvest Foods Group</h3>
+<div align="center">
 
-🌱 Current Focus:
-Developing backend software(api design and managment), database schema design and managment(SQL, NoSQL), containerization (Docker), deployment (cloud and on-premise), and operations through automation (IAC using Ansible & Shell), collaboration, and continuous integration/continuous deployment (CI/CD) practices.
+# Mahmoud Ramy Elbehery
 
-💬 Expertise:
-With over 8 years of experience in IT infrastructure, network management, system operations, and service management, I bring a wealth of knowledge to every project, I specialize in network security and infrastructure engineering for data centers. While also embracing software engineering and DevOps roles in freelance projects, further enhances my technological proficiency, allowing me to bridge the gap between system administration and software development.
+**IT Infrastructure, DevOps & Network Security Consultant**  
+*Senior System Administrator & IT Infrastructure Engineer*
 
-My diverse background enables me to excel in backend development and seamlessly integrate DevOps practices into projects. This holistic perspective allows me to lead initiatives from inception to execution efficiently, ensuring successful outcomes within budgetary and time constraints. I’m driven by collaboration and a continuous desire to innovate, applying my skills to solve complex challenges.
-**
+[![Portfolio](https://img.shields.io/badge/Portfolio-mahmoudelbehery.com-10b981?style=for-the-badge)](https://mahmoudelbehery.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mahmoudelbehery)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-0f172a?style=for-the-badge&logo=microsoftoutlook)](mailto:mahmoudramy93@outlook.com)
 
-- ⚡ Fun fact **I think I like to know how things work under the hood**
+</div>
 
-<h1>Skills Portfolio<h1/>
+---
 
-## Software Engineering & Web Development
-- Proficient in Python, Node.js
-- Backend development with Express.js, Flask
-- Database schema design (SQL, NoSQL databases)
-- API Design & management
-- Application deployment using K8s and AWS
+### About Me
 
-## System Administration & DevOps
-- Linux/Unix and Windows Server Administration
-- Network Configuration and Security (cisco, Paloalto, Fortinet, Sophose)
-- Cloud Services Management (AWS, Azure)
-- Virtualization Technologies (VMware, Hyper-V)
-- Containerization & Orchestration (Docker, kubernetes)
-- Continuous integration/Continuous deployment (CI/CD) (Github action, Argo CD)
-- Configuration Management (CM) & Infrastructure as Code (IaC) with Ansible, teraform
-- Automation and Scripting (Bash, PowerShell, Python)
-- System Monitoring and Performance Tuning (Datadog, Prometheus)
-- Disaster Recovery and Backup Solutions (Veeam, Acronis)
+With **8+ years of hands-on experience** in enterprise IT infrastructure, system administration, and network security, I help businesses keep their daily operations steady, protected, and easy for teams to rely on—supporting clients seamlessly across international time zones.
 
-- 📫 How to reach me: <br/>
-                      **mahmoudramy93@outlook.com** <br/>
-                      **https://mahmoud-elbehery.netlify.app/** <br/>
-                      **www.linkedin.com/in/mahmoud-ramy-elbehery** <br/>
-                      **https://twitter.com/mahmoudramy93**
--  🕑︎ Time Zone: Africa/Cairo
+- 🌍 **Availability:** Open for remote IT consulting, infrastructure audits, cloud deployments, and ongoing technical support.
+- 🏢 **Current Role:** Senior System Administrator & IT Infrastructure Engineer at **Harvest Foods Group**.
+- 📍 **Location:** Alexandria, Egypt (`Africa/Cairo` • Flexible across global time zones).
+
+---
+
+### Core Technical Pillars
+
+| Domain | Key Technologies & Practices |
+| :--- | :--- |
+| **Remote Support & Systems** | Windows Server, Active Directory, Group Policy, Linux Administration, VMware ESXi, Veeam Backup & Replication |
+| **Firewall & Network Security** | FortiGate & Sophos Next-Gen Firewalls, Site-to-Site & Remote VPNs, LDAP/MFA, Kaspersky Next EDR |
+| **Microsoft 365 & Cloud** | Tenant Administration, Exchange, SPF/DKIM/DMARC Email Security, AWS (Lightsail, Amplify, Route 53, SES), SSL |
+| **Network Architecture** | Multi-Site LAN/WAN, VLANs, Ubiquiti Wireless Bridges, Server Room Standardization, Grandstream VoIP, IP CCTV |
+| **Automation & Backend** | Docker, CI/CD (GitHub Actions), Ansible, Bash, PowerShell, Python, Node.js, REST APIs |
+
+---
+
+### Featured Work & Contact
+
+- 🌐 **Website & Case Studies:** [mahmoudelbehery.com](https://mahmoudelbehery.com)
+- 💼 **LinkedIn:** [linkedin.com/in/mahmoudelbehery](https://www.linkedin.com/in/mahmoudelbehery)
+- 𝕏 **X (Twitter):** [@mahmoudramy93](https://x.com/mahmoudramy93)
+- ✉️ **Direct Email:** [mahmoudramy93@outlook.com](mailto:mahmoudramy93@outlook.com)
