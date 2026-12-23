@@ -6,7 +6,7 @@
 *Senior System Administrator & IT Infrastructure Engineer*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mahmoudelbehery.com-10b981?style=for-the-badge)](https://mahmoudelbehery.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mahmoudelbehery)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mahmoud-ramy-elbehery/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-0f172a?style=for-the-badge&logo=microsoftoutlook)](mailto:mahmoudramy93@outlook.com)
 
 </div>
@@ -38,6 +38,6 @@ With **8+ years of hands-on experience** in enterprise IT infrastructure, system
 ### Featured Work & Contact
 
 - 🌐 **Website & Case Studies:** [mahmoudelbehery.com](https://mahmoudelbehery.com)
-- 💼 **LinkedIn:** [linkedin.com/in/mahmoudelbehery](https://www.linkedin.com/in/mahmoudelbehery)
+- 💼 **LinkedIn:** [linkedin.com/in/mahmoudelbehery](https://www.linkedin.com/in/mahmoud-ramy-elbehery/)
 - 𝕏 **X (Twitter):** [@mahmoudramy93](https://x.com/mahmoudramy93)
 - ✉️ **Direct Email:** [mahmoudramy93@outlook.com](mailto:mahmoudramy93@outlook.com)
