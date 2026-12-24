@@ -1,43 +1,31 @@
-<div align="center">
+# Hi, I'm Mahmoud Ramy Elbehery
 
-# Mahmoud Ramy Elbehery
+**Senior IT Infrastructure, DevOps & Network Security Consultant**  
+*8+ years designing, hardening, and operating enterprise networks, hybrid cloud hosting, and mission-critical IT systems.*
 
-**IT Infrastructure, DevOps & Network Security Consultant**  
-*Senior System Administrator & IT Infrastructure Engineer*
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-mahmoudelbehery.com-10b981?style=for-the-badge)](https://mahmoudelbehery.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mahmoud-ramy-elbehery/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-0f172a?style=for-the-badge&logo=microsoftoutlook)](mailto:mahmoudramy93@outlook.com)
-
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-mahmoudelbehery.com-059669?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahmoudelbehery.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahmoud_Elbehery-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-ramy-elbehery/)
+[![X](https://img.shields.io/badge/X-@mahmoudramy93-0F172A?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mahmoudramy93)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:mahmoudramy93@outlook.com)
 
 ---
 
-### About Me
-
-With **8+ years of hands-on experience** in enterprise IT infrastructure, system administration, and network security, I help businesses keep their daily operations steady, protected, and easy for teams to rely on—supporting clients seamlessly across international time zones.
-
-- 🌍 **Availability:** Open for remote IT consulting, infrastructure audits, cloud deployments, and ongoing technical support.
-- 🏢 **Current Role:** Senior System Administrator & IT Infrastructure Engineer at **Harvest Foods Group**.
-- 📍 **Location:** Alexandria, Egypt (`Africa/Cairo` • Flexible across global time zones).
+### Core Focus Areas
+- **Network & Perimeter Security:** FortiGate & Sophos NGFW, Multi-WAN SD-WAN Failover, IPsec/SSL VPNs, VLAN/ACL Isolation, Central EDR
+- **Systems & Virtualization:** VMware ESXi, Hyper-V, Windows Server, Active Directory (AD DS/GPO/LDAP), Veeam 3-2-1 Disaster Recovery
+- **Cloud, DevOps & Hosting:** Hardened Ubuntu/Linux, Docker, Nginx Reverse Proxy, Auto-SSL, GitHub Actions CI/CD, AWS, Automated Off-Site Backups
+- **Microsoft 365 & Email Security:** Zero-Downtime Migrations, MFA Enforcement, SPF/DKIM/DMARC Deliverability Hardening
 
 ---
 
-### Core Technical Pillars
+### Featured Architecture Blueprints & Case Studies
 
-| Domain | Key Technologies & Practices |
-| :--- | :--- |
-| **Remote Support & Systems** | Windows Server, Active Directory, Group Policy, Linux Administration, VMware ESXi, Veeam Backup & Replication |
-| **Firewall & Network Security** | FortiGate & Sophos Next-Gen Firewalls, Site-to-Site & Remote VPNs, LDAP/MFA, Kaspersky Next EDR |
-| **Microsoft 365 & Cloud** | Tenant Administration, Exchange, SPF/DKIM/DMARC Email Security, AWS (Lightsail, Amplify, Route 53, SES), SSL |
-| **Network Architecture** | Multi-Site LAN/WAN, VLANs, Ubiquiti Wireless Bridges, Server Room Standardization, Grandstream VoIP, IP CCTV |
-| **Automation & Backend** | Docker, CI/CD (GitHub Actions), Ansible, Bash, PowerShell, Python, Node.js, REST APIs |
+| # | Architecture Blueprint | Core Stack | Highlights |
+| :-: | :--- | :--- | :--- |
+| **01** | [**Enterprise Data Center & ERPNext Architecture**](https://github.com/mahmoudramy93/enterprise-datacenter-erpnext-architecture) | `VMware ESXi` `Sophos` `Active Directory` `Veeam 3-2-1` | High-availability virtualized cluster with encrypted VPNs and immutable backup strategy |
+| **02** | [**FortiGate Multi-WAN Security & Central EDR**](https://github.com/mahmoudramy93/fortigate-multiwan-security-edr-blueprint) | `FortiGate` `SD-WAN` `AD LDAP` `5-VLAN ACLs` `EDR` | Automated dual-ISP failover, identity-aware firewall rules, and centralized endpoint defense |
+| **03** | [**DevOps Production Hosting & Email Security**](https://github.com/mahmoudramy93/devops-production-hosting-email-security) | `Linux` `Docker` `Nginx` `GitHub Actions` `M365/SES` | Hardened CI/CD hosting (99.9% uptime), S3 encrypted backups, and 10/10 DMARC deliverability |
+| **04** | [**Coastal Resort PtMP Wireless CCTV & Biometric HR**](https://github.com/mahmoudramy93/coastal-resort-ptmp-wireless-cctv-hr) | `Ubiquiti airMAX` `5 GHz PtMP` `150+ CCTV` `Biometric HR` | Multi-sector outdoor wireless backbone stabilizing 150+ cameras and 400+ staff attendance |
+| **05** | [**Turnkey Factory IT Infrastructure & ERP Readiness**](https://github.com/mahmoudramy93/turnkey-factory-it-erp-readiness) | `42U Rack` `Cat6 Copper` `Grandstream VoIP` `Hikvision` | Greenfield physical & logical network buildout with QoS VLANs and As-Built handover docs |
 
----
-
-### Featured Work & Contact
-
-- 🌐 **Website & Case Studies:** [mahmoudelbehery.com](https://mahmoudelbehery.com)
-- 💼 **LinkedIn:** [linkedin.com/in/mahmoudelbehery](https://www.linkedin.com/in/mahmoud-ramy-elbehery/)
-- 𝕏 **X (Twitter):** [@mahmoudramy93](https://x.com/mahmoudramy93)
-- ✉️ **Direct Email:** [mahmoudramy93@outlook.com](mailto:mahmoudramy93@outlook.com)
+> Full bilingual case studies, SLA retainers, and CV download: **[mahmoudelbehery.com/projects](https://mahmoudelbehery.com/projects)**
